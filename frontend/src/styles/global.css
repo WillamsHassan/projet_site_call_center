@@ -1,0 +1,11 @@
+@import "tailwindcss";
+
+@layer components {
+  .primary-btn {
+    @apply bg-green-600 hover:bg-green-700 text-white px-6 py-3 rounded-xl transition;
+  }
+ .text-primary {
+    @apply text-green-600 ;
+  }
+}
+
